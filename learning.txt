@@ -1,1 +1,4 @@
+What I have learned from this course
+
+In this course, I learned how to use Git and GitHub, including cloning repositories, making commits, pushing changes, and collaborating with others.
 In this course, I learned how to use Git and GitHub, including cloning repositories, making commits, pushing changes, and collaborating with others.
