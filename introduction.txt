@@ -1,0 +1,5 @@
+Brief Introduction About Myself
+
+My name is Yasser. I am a student interested in technology, business, and self-development. I enjoy learning new skills and improving myself every day.
+
+This repository is part of my journey to learn GitHub and version control. I am excited to build more projects and grow my skills in the future.
